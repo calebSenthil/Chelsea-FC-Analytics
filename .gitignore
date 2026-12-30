@@ -1,0 +1,17 @@
+# Local data and credentials
+*.duckdb
+*.duckdb.wal
+apikey.txt
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Backups and local environments
+*.bak
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+*-env/
+.pytest_cache/
